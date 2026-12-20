@@ -1,4 +1,4 @@
-<img width="1600" height="610" alt="5 5" src="https://github.com/user-attachments/assets/a3d1d68c-d542-4032-ac3f-805a2d6ca8bf" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M5
+Programming-2025-Odd-M5
 # IAPR-5- Module 5 - FoC
 ## 9. Implementation of recursion.
 ## 10. Implementation of programs using pointer arithmetic.
