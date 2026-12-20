@@ -1,4 +1,4 @@
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M5
+<img width="1600" height="610" alt="5 5" src="https://github.com/user-attachments/assets/a3d1d68c-d542-4032-ac3f-805a2d6ca8bf" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M5
 # IAPR-5- Module 5 - FoC
 ## 9. Implementation of recursion.
 ## 10. Implementation of programs using pointer arithmetic.
@@ -39,7 +39,11 @@
 ### Step 12: 
   Stop
 # Program:
+<img width="1496" height="788" alt="5 1" src="https://github.com/user-attachments/assets/91a99a4a-bab6-4414-95c8-118c3f941052" />
+
 # Output:
+<img width="1496" height="788" alt="5 1" src="https://github.com/user-attachments/assets/ec33a4da-f1b3-4ad9-95c1-c09d9c390008" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -77,7 +81,11 @@
 ### Step 10:
   Stop
 # Program:
+<img width="1247" height="712" alt="5 2" src="https://github.com/user-attachments/assets/ebb7a841-49bc-4c21-ae4e-7b1f8321797e" />
+
 # Output:
+<img width="1247" height="712" alt="5 2" src="https://github.com/user-attachments/assets/ac2043df-3e20-4072-96a0-4850a24716f8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -119,7 +127,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 12:
   Stop
 # Program:
+<img width="1297" height="840" alt="5 3" src="https://github.com/user-attachments/assets/08b5f6e3-c4d8-4edb-b201-5f360f7e7a80" />
+
 # Output:
+<img width="1297" height="840" alt="5 3" src="https://github.com/user-attachments/assets/49f593e3-1d8a-44c3-8968-38a4841b13e5" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -161,7 +173,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="1257" height="647" alt="5 4" src="https://github.com/user-attachments/assets/21302102-e920-41ea-adb0-2254eb6a69ed" />
+
 # Output:
+<img width="1257" height="647" alt="5 4" src="https://github.com/user-attachments/assets/c175f6c2-4fd6-4218-8ba2-e82e62f740f8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -197,6 +213,12 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1600" height="610" alt="5 5" src="https://github.com/user-attachments/assets/e93399a6-c177-4d54-826f-dbff0ff4d2d7" />
+
+
 # Output:
+<img width="1600" height="610" alt="5 5" src="https://github.com/user-attachments/assets/1b7d7ea3-77f3-4a0c-86cf-f014f6c40b24" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
